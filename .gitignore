@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build output
+/dist/
+/build/
+/.vite/
+*.tsbuildinfo
+
+# Environment files (never commit real values; keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Foundry output and the vendored forge-std library (install with `forge install`)
+/contracts/out/
+/contracts/cache/
+/cache/
+/broadcast/
+/lib/
+
+# Logs and runtime captures
+*.log
+console.jsonl
+traces.jsonl
+
+# Secrets and key material
+.circle/
+recovery_file*
+*.pem
+*.key
+*.keystore
+
+# Editor and OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local tooling and exports
+/.agents/
+/meridian-source.zip
